@@ -1,0 +1,44 @@
+
+/* SoundWave - Accessibility Improvements */
+
+/* Visible keyboard focus */
+:focus-visible {
+    outline: 3px solid #22D3EE;
+    outline-offset: 4px;
+}
+
+/* Smooth button interaction */
+button {
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Button hover effect */
+button:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(34, 211, 238, 0.15);
+}
+
+/* Disabled button appearance */
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* Accessible timeline focus */
+#timeline:focus-visible {
+    outline: 3px solid #22D3EE;
+    outline-offset: 5px;
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
